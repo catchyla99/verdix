@@ -1,0 +1,46 @@
+# Secrets
+.env
+
+# Large local data — never push
+data_new/
+data/
+
+# pip artifacts
+pip-*/
+pip-26.1.2/
+*.whl
+*.tar.gz
+pip_debug.txt
+
+# Claude Code settings
+.claude/
+
+# Personal files
+*.pdf
+Sumiran_*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Model cache
+.cache/
+.fastembed_cache/
+
+# Checkpoints and logs
+data_new/
+*.log
+
+# Legacy
+chroma_db/
+*.npy
+*.idx
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

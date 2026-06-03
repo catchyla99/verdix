@@ -1,5 +1,5 @@
 # App dependencies (installed on HuggingFace Spaces)
-streamlit>=1.35.0
+streamlit>=1.40.0
 fastembed>=0.3.1
 onnxruntime>=1.26.0
 qdrant-client>=1.9.0
